@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Co-présidente
+role: Étudiante
 
 # Organizations/Affiliations
 organizations:
@@ -29,17 +29,17 @@ bio: Short bio.
 #  - Interet 2
 #  - Interet 3
 
-#education:
-#  courses:
-#    - course: Baccalauréat Scientifique
-#      institution: Lycée Jules Guesde
-#      year: 2025
+education:
+  courses:
+    - course: Baccalauréat scientifique
+      institution: Lycée Jules Guesde
+      year: 2025
 
 # Social/Academic Networking
-social:
-  - icon: envelope
-    icon_pack: fas
-    link: 'mailto:hajar@mathsetmaryam.fr?subject=Contact'
+#social:
+#  - icon: envelope
+#    icon_pack: fas
+#    link: 'mailto:hajar@mathsetmaryam.fr?subject=Contact'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''

@@ -1,15 +1,13 @@
 ---
-title: Déjouer les rouages et les biais des réseaux sociaux
+title: Déjouer les biais des réseaux sociaux
 date: '2024-03-08'
 type: book
 weight: 40
 highlight: true
 tags:
-  - Réseaux Sociaux
-  - Intelligence Artificielle
-  - Desinformation
-  - Sensibilisation
-  - Conseils Pratiques
+  - pollution invisible
+  - biais du survivant
+  - biais de surconfiance
 ---
 
 Pour sortir du paradigme diviser pour mieux régner.
@@ -29,7 +27,7 @@ Les <b>biais de confirmation</b>, fréquents sur les réseaux sociaux, renforcen
 
 Parmi les autres biais fréquents, on peut citer
 * <b>Aversion pour les pertes</b> : Les humains surévaluent ce qu’ils possèdent. La dissymétrie entre les gains et les pertes entraîne une réticence au changement. 
-* <b>Refus du Hasard</b> : Assure le succès des théories complotistes, basées sur des coïncidences expliquées.
+* <b>Refus du hasard</b> : Assure le succès des théories complotistes, basées sur des coïncidences expliquées.
 * <b>Illusion du choix</b> : L’adhérence est renforcée chez les sujets qui pensent qu’ils ont eu le choix, par exemple à travers la customisation d'un profil ou les réglages d'un compte.
 * <b>Surconfiance et illusion de contrôle</b> : Plus un expert est expert, plus il se trompe avec confiance (Dunning Kruger effect, 2011), fréquent sur les plateaux télévisions. 
 
@@ -70,7 +68,7 @@ Cette dernière section apporte quelques conseils pratiques pour déjouer les ro
 2. Privilégier <b>un appel ou une visite</b> pour communiquer avec votre entourage.
 3. S'informer auprès de <b>sources fiables</b>. Privilégier la qualité sur la quantité.
 4. Faire preuve de <b>discernement</b> et d’<b>esprit critique</b>. Être attentif aux <b>conflits d’intérêts</b> et <b>greenwashing</b>, aux biais et aux non dits. D'où vient l’argent? Quel est le but? Qui est invisibilisé?
-5. Investir son temps et énergie sur le <b>long terme</b>. [Apprendre une langue](https://www.mtpcours.fr/p/language-learning/), à cuisiner, à bricoler… faire du sport, de la musique, du bénévolat, de l’artisanat. Soutenir une cause. Réécrire le futur avec de nouveaux imaginaires.
+5. Investir son temps et énergie sur le <b>long terme</b>. [Apprendre une langue](https://www.mathsetmaryam.fr/p/language-learning/), à cuisiner, à bricoler… faire du sport, de la musique, du bénévolat, de l’artisanat. Soutenir une cause. Réécrire le futur avec de nouveaux imaginaires.
 
 {{< figure src="numeco/JO-2024.png" caption="<b>Défi de déconnexion</b> du 22 au 25 mai 2024. Trois jours sans réseaux sociaux, prêt à relever le défi?">}}
 

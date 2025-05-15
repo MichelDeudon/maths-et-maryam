@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position
-role: Maitresse de Conférences, HDR
+role: Maitresse de conférences, HDR
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry
-    url: "https://iefe.www.univ-montp3.fr/fr/annuaire_recherche/sofia-belghiti-mahut"
+  - name: Université Paul Valéry / UFR4
+    url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.

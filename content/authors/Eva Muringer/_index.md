@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Entrepreneuse et co-fondatrice.
+role: Entrepreneuse et co-fondatrice
 
 # Organizations/Affiliations
 organizations:
@@ -29,11 +29,17 @@ interests:
   - Aide à domicile
   - Lutte contre les exclusions
 
-#education:
-#  courses:
-#    - course: Agrégation de Mathématiques
-#      institution: Université de Montpellier
-#      year: 2005
+education:
+  courses:
+    - course: Agrégation d'économie gestion, GRH
+      institution: Université de Rennes
+      year: 2008
+    - course: Master
+      institution: Université Nancy 2s
+      year: 2004
+    - course: Licence de commerce internatinal
+      institution: Newcastle University
+      year: 2003
 
 # Social/Academic Networking
 #social:

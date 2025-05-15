@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position
-role: Animatrice et co-présidente
+role: Médiatrice et co-présidente
 
 # Organizations/Affiliations
 organizations:
-  - name:
-    url: ''
+  - name: i.PEICC
+    url: 'https://pec-en-occitanie.org/ipeicc.html'
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.
@@ -28,6 +28,7 @@ interests:
   - Educ Pop
   - Histoire
   - Théâtre
+  - Animation
 
 education:
   courses:
@@ -46,9 +47,10 @@ social:
   - icon: envelope
     icon_pack: fas
     link: 'mailto:morgann@mathsetmaryam.fr?subject=Contact'
-  - icon: phone
-    icon_pack: fas
-    link: 'tel:0647095044'
+    
+#  - icon: phone
+#    icon_pack: fas
+#    link: 'tel:xxxxxxxxxx'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''

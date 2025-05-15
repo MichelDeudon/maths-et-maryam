@@ -5,10 +5,22 @@ summary: Lutte contre les exclusions et vie associative, prévention, éducation
 date: '2023-05-25'
 type: book
 tags:
-  - Santé
-  - Sport
-  - La Paillade
-  - La Mosson
+  - soutien scolaire montpellier
+  - cours maths montpellier
+  - soutien mathématiques montpellier
+  - aide aux devoirs montpellier
+  - math montpellier
+  - aide devoir montpellier
+  - tuteur
+  - accompagnement scolaire montpellier
+  - aide en math
+  - soutien math
+  - perfectionnement scolaire montpellier
+  - roller dance montpellier
+  - roller disco montpellier
+  - roller dance
+  - reparation roller
+  - roller debutant
 image:
   placement: 1
   focal_point: 'Smart'
@@ -28,9 +40,11 @@ image:
 
 Et bilan moral, bilans filanciers, rapports d'activités...
 
-* PV [AG #1](https://www.mathsetmaryam.fr/u/PV-AG-juin-2024.pdf)
-* PV [AG #2](https://www.mathsetmaryam.fr/u/PV-AG-novembre-2024.pdf)
+* Procès verbal [AG #4](https://www.mathsetmaryam.fr/u/PV-AG-juillet-2026.pdf) (juillet 2026)
+* Procès verbal [AG #3](https://www.mathsetmaryam.fr/u/PV-AG-mai-2025.pdf) (mai 2025)
+* Procès verbal [AG #2](https://www.mathsetmaryam.fr/u/PV-AG-novembre-2024.pdf) (novembre 2024)
+* Procès verbal [AG #1](https://www.mathsetmaryam.fr/u/PV-AG-juin-2024.pdf) (juin 2024)
 
 ## Statuts de l'association
 
-Vous pouvez télécharger sur ce site les [statuts de notre association](https://www.mathsetmaryam.fr/u/Statuts-Maths-et-Maryam.pdf) et la [publication au journal officiel](https://www.mathsetmaryam.fr/u/JOAFE-Maths-et-Maryam.pdf) du 21 mai 2024.
+Vous pouvez télécharger sur ce site les [statuts de notre association](https://www.mathsetmaryam.fr/u/Statuts-Maths-et-Maryam.pdf) (dernière modification le 11 mai 2025), les [statuts originaux](https://www.mathsetmaryam.fr/u/Statuts-Maths-et-Maryam.pdf) et la [publication au journal officiel](https://www.mathsetmaryam.fr/u/JOAFE-Maths-et-Maryam.pdf) du 21 mai 2024.

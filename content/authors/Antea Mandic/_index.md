@@ -18,16 +18,16 @@ role: Bénévole
 
 # Organizations/Affiliations
 organizations:
-  - name: 
+  - name: Back in Berlin
     url: ""
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.
 
 interests:
-  - Educ Pop
   - Droits de l'enfant
-  - Patinoire
+  - Danse
+  - Chant
 
 education:
   courses:

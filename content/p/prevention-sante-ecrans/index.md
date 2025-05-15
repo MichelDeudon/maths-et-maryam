@@ -2,13 +2,7 @@
 title: Atelier de prévention santé écrans
 date: 2024-04-11
 tags:
-- Réseaux Sociaux
-- Sciences participatives
-- Conseils Pratiques
-- Santé
-- Prévention écrans
-- La Paillade
-- La Mosson
+- accompagnement scolaire montpellier
 ---
 
 Merci à Anaïs et au centre social CAF l'Île aux Familles.
@@ -31,7 +25,7 @@ Les participantes ont apprécié les <b>temps collectifs d’échanges et de dé
 
 Vous pouvez télécharger notre synthèse complète de l'atelier en ligne.
 
-{{% cta cta_link="./u/Temoignages-reseaux-sociaux-Montpellier-avril-2025.pdf" cta_text="Télécharger notre synthèse de l'atelier" %}}
+{{< cta cta_text="Télécharger notre synthèse de l'atelier" cta_link="https://www.mathsetmaryam.fr/u/Temoignages-reseaux-sociaux-Montpellier-avril-2025.pdf" >}}
 
 ## Pour aller plus loin
 

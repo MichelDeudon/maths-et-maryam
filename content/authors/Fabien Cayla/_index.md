@@ -18,8 +18,8 @@ role: Professeur agrégé de mathématiques
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry
-    url: "https://www.univ-montp3.fr/"
+  - name: Université Paul Valéry / UFR6
+    url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.

@@ -8,5 +8,3 @@ design:
 ---
 
 {{% cta cta_link="./c/" cta_text="Explorer les projets ✅" %}}
-
-{{% cta cta_link="./p/" cta_text="Voir notre blog ✅" %}}

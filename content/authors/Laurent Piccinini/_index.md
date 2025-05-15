@@ -14,19 +14,18 @@ authors:
 superuser: false
 
 # Role/position
-role: Professeur agrégé de mathématiques
+role: Professeur agrégé de mathématiques et VP numérique
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry
-    url: "https://www.univ-montp3.fr/fr/organisation/pr%C3%A9sidence-direction-générale-des-services"
+  - name: Université Paul Valéry / UFR6
+    url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.
 
 interests:
-  - Numérique
-  - Écologie
+  - Numérique et écologie
   - Sciences de l'éducation
 
 education:

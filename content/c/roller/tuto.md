@@ -4,7 +4,13 @@ date: '2024-07-09'
 type: book
 weight: 10
 tags:
-  - Tuto Roller
+  - cours de roller montpellier
+  - leçon de roller
+  - roller dance
+  - roller dance montpellier
+  - roller debutant
+  - roller disco montpellier
+  - roller montpellier
 ---
 
 Tutoriel pour débuter en roller.

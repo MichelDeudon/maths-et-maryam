@@ -2,20 +2,15 @@
 title: Optimisation et Régularisation
 date: '2023-01-23'
 type: book
-weight: 20
+weight: 70
 math: true
-tags:
-  - Regression lineaire
-  - Regression logistique
-  - Descente de gradient
-  - Regularisation ML
 ---
 
 Optimisation et régularisation des modèles.
 
 <!--more-->
 
-## Optimisation et régularisation des modèles
+## Optimisation de modèle
 
 {{< icon name="clock" pack="fas" >}} 12h, 6x2h par semaine
 

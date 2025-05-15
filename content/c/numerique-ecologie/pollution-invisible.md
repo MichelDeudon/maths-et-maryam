@@ -5,8 +5,7 @@ type: book
 weight: 20
 highlight: true
 tags:
-  - Sobriété Numérique
-  - Santé
+  - pollution invisible
 ---
 
 Impacts du numérique: environnementaux, sanitaires et sociaux.

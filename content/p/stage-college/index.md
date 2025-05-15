@@ -2,14 +2,17 @@
 title: Stage d'automne pour collégien.ne.s
 date: 2024-11-01
 tags:
-- Français
-- Maths
-- Histoire
-- Science
-- Tutorat
-- Soutien scolaire Montpellier
-- La Paillade
-- La Mosson
+- soutien scolaire montpellier
+- cours maths montpellier
+- soutien mathématiques montpellier
+- aide aux devoirs montpellier
+- math montpellier
+- aide devoir montpellier
+- tuteur
+- accompagnement scolaire montpellier
+- aide en math
+- soutien math
+- perfectionnement scolaire montpellier
 ---
 
 Merci aux adhérents de l'association ASSAMR34 et aux tuteurs/tutrices de Maths et Maryam.
@@ -82,4 +85,4 @@ Chaque élève a bénéficié d'un bilan personnalisé en fin de stage pour abor
 
 ## Pour aller plus loin
 
-Voir aussi notre blog [7 astuces pour progresser en maths](https://www.mathsetmaryam.fr/p/7-astuces-pour-progresser-en-maths/).
+Voir aussi notre blog [7 astuces pour progresser en maths](https://www.mathsetmaryam.fr/p/comment-s-ameliorer-en-maths/).

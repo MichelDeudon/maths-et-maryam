@@ -5,11 +5,7 @@ type: book
 weight: 30
 highlight: true
 tags:
-  - Réseaux Sociaux
-  - Sciences participatives
-  - Conseils Pratiques
-  - Santé
-  - Prévention écrans
+  - pollution invisible
 ---
 
 Méthodes de prévention.

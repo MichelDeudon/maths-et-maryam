@@ -5,9 +5,8 @@ type: book
 weight: 60
 highlight: true
 tags:
-  - Innovations
-  - Récits de la transition
-  - Sciences participatives
+  - récits de la transition
+  - pollution invisible
 ---
 
 Pour un numérique responsable.
@@ -38,7 +37,7 @@ La licence et le [master MIASHS](https://ufr6.www.univ-montp3.fr/fr/formation/ma
 
 La recherche ouverte permet de <b>valoriser des données</b> et <b>produire des connaissances</b>, par exemple à partir de la [Base Adresse Nationale](https://adresse.data.gouv.fr/donnees-nationales), pour soulever des questions et nourir des débats.
 
-{{< figure src="numeco/jeu-educatif.png" caption="[Jeu de memory](https://www.mtpcours.fr/u/Jeux-Memory-Montpellier-qui-est-ce.pdf) open source (licence Creative Commons) pour déconstruire les biais de genre et stéréotypes. Source: [nlp201-street-names-gender-analysis - Framagit](https://framagit.org/MichelDeudon/nlp201-street-names-gender-analysis).">}} 
+{{< figure src="numeco/jeu-educatif.png" caption="[Jeu de memory](https://www.mathsetmaryam.fr/u/Jeux-Memory-Montpellier-qui-est-ce.pdf) open source (licence Creative Commons) pour déconstruire les biais de genre et stéréotypes. Source: [nlp201-street-names-gender-analysis - Framagit](https://framagit.org/MichelDeudon/nlp201-street-names-gender-analysis).">}} 
 
 ## Sciences participatives
 

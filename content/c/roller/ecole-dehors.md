@@ -4,9 +4,13 @@ date: '2024-07-09'
 type: book
 weight: 40
 tags:
-  - Roller Dance
-  - Aide au devoir Montpellier
-  - Soutien scolaire Montpellier
+  - cours de roller montpellier
+  - leçon de roller
+  - roller dance
+  - roller dance montpellier
+  - roller debutant
+  - roller disco montpellier
+  - roller montpellier
 ---
 
 Dites oui au roller danse.
@@ -23,6 +27,6 @@ La <b>sensation de liberté</b>, le plaisir et la concentration nécéssaire au 
 
 Le roller permet aussi de créer des ponts entre le sport, la culture et les sciences. Que ce soit à travers des ateliers de bricolage, des tutos en anglais ou des opérations de calcul mental, <b>l'expérience du roller</b> donne à réfléchir et offre un espace sain de créativité et développement personnel.
 
-## Pour toutes et pour tous
+## Pour toutes et tous
 
 {{< youtube t0LSkX46dS4>}}

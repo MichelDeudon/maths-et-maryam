@@ -5,11 +5,8 @@ type: book
 weight: 50
 highlight: true
 tags:
-  - Innovations
-  - Récits de la transition
-  - Sobriété Numérique
-  - Prévention écrans
-  - Nouveaux Imaginaires
+  - histoire du digital
+  - récits de la transition
 ---
 
 Cultiver le pouvoir des récits pour unir et encapaciter.
@@ -53,16 +50,12 @@ L'interview suivant d'Amélie Nothomb publié le 21 août 2024 est également in
 ## Publication de récits de la transition
 
 Ce projet consiste à réaliser un entretien et un article, portrait ou podcast. 
-Vous pouvez par exemple contacter des alumnis (anciens diplômés) engagés et investis dans des associations, des institutions, des entreprises sociales et solidaires, des projets de sciences participatives...
-
-Exemple de portrait: [Pot@maï : énergie, autonomie et résilience pour les femmes africaines](https://www.lajauneetlarouge.com/potamai-energie-autonomie-et-resilience-pour-les-femmes-africaines/) par Emilie Catel et Lise Dargentolle.
-
-Exemple de podcast: [Nouvelle Conscience](https://podcast.ausha.co/nouvelle-conscience) par Manon Sala.
+Vous pouvez par exemple contacter des anciens diplômés, engagés et investis dans des associations, des institutions, des entreprises sociales et solidaires, des projets de sciences participatives...
 
 Ce projet est l’occasion de développer votre réseau et soutenir des initiatives locales, solidaires et sociales. 
 C’est aussi l’occasion de développer votre créativité, sensibiliser le public au Bien Vivre Ensemble et s’interroger sur le pouvoir de la narration et des imaginaires, d'un point de vue littéraire et engagé (recueil de récits), comme catalyseur de la transition sociale et écologique.
 
-Lien utile: [Portraits de diplômés | UPVM](https://www.univ-montp3.fr/fr/pr%C3%A9sentation/portraits-de-dipl%C3%B4m%C3%A9s)
+Lien utile: [Portraits de diplômés | UMPV](https://www.umpv.fr/fr/formation/sorienter/portraits-de-diplomes)
 
 <b>Description</b> <br>
 En binôme, vous réaliserez un entretien.

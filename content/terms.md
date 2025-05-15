@@ -22,7 +22,6 @@ Le site [mathsetmaryam.fr](https://www.mathsetmaryam.fr/) est édité par Maths 
 
 Michel Deudon, co-président de l’association Maths et Maryam. <br>
 E-mail : michel “at” mathsetmaryam.fr <br>
-Tel : +33 (0)6 13 83 54 12
 
 ## Hébergeur
 

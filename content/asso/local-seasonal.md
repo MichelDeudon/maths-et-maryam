@@ -4,16 +4,11 @@ date: '2023-09-28'
 type: book
 weight: 40
 highlight: true
-tags:
-  - Sensibilisation
-  - Conseils Pratiques
 ---
 
 Une association loi 1901 créée en 2020.
 
 <!--more-->
-
-{{< figure src="assos/local-seasonal-renovation-ecologique-asso-GSC.png" caption="Renovation écologique à La Paillade, Montpellier - du lundi 21/08 au vendredi 25/08 2023.">}}
 
 ## Présentation
 

@@ -1,20 +1,24 @@
 ---
-title: Prépa Mathématiques
+title: Mathématiques
 linkTitle: Maths
 summary: Cours collectifs de mathématiques et soutien scolaire de la primaire au lycée, à Montpellier. Cours d'analyse, d'algèbre, géométrie, statistiques et programmation Python.
-date: '2023-04-11'
+date: '2026-09-15'
 type: book
 image:
 tags:
-  - Math Montpellier
-  - Soutien scolaire Montpellier
-  - Brevet
-  - Baccalauréat
-  - Master
-  - Association cours de maths
-  - Cours de maths Montpellier
-  - Aide en mathématiques
-  - Aide au devoir Montpellier
+  - soutien scolaire montpellier
+  - cours maths montpellier
+  - soutien mathématiques montpellier
+  - prof maths montpellier
+  - aide aux devoirs montpellier
+  - math montpellier
+  - aide devoir montpellier
+  - tuteur
+  - accompagnement scolaire montpellier
+  - aide en math
+  - soutien math
+  - perfectionnement scolaire montpellier
+  - progresser en maths
 image:
   placement: 1
   focal_point: 'Bottom'
@@ -43,9 +47,9 @@ Une sélection d'exercices de mathématiques et solutions par niveaux:
 
 Merci aux enseignants de mathématiques du lycée Henri IV et Louis Le Grand !
 
-## Enseignement supérieur
+## Lycée et supérieur
 
-Cours de maths dispensés à l'université Paul Valéry Montpellier 3, en [licence et master MIASHS](https://ufr6.www.univ-montp3.fr/fr/licence_miashs):
+Cours de maths dispensés au lycée et à l'université Paul Valéry Montpellier 3, en [licence et master MIASHS](https://ufr6.www.univ-montp3.fr/fr/licence_miashs):
 
 {{< list_children >}}
 
@@ -54,6 +58,7 @@ Cours de maths dispensés à l'université Paul Valéry Montpellier 3, en [licen
 - [Programme de mathématiques](https://eduscol.education.fr/1723/programmes-et-ressources-en-mathematiques-voie-gt) au lycée général/technologique (Eduscol).
 - Présentation du [Cycle Pluridisciplinaire d'Études Supérieures](https://www.enseignementsup-recherche.gouv.fr/fr/le-cycle-pluridisciplinaire-d-etudes-superieures-84197) (CPES) et des [Classes Préparatoires aux Grandes Écoles](https://www.enseignementsup-recherche.gouv.fr/fr/classes-preparatoires-aux-grandes-ecoles-cpge-46496) (CPGE).
 - [Bibmath](https://www.bibmath.net/), la bibliothèque des mathématiques.
+- [MathALEA](https://coopmaths.fr/alea/), un générateur d'exercices de mathématiques proposé par [CoopMaths](https://coopmaths.fr/www/), une association à but non lucratif d'enseignants de mathématiques qui coopèrent pour créer des activités pédagogiques sous licences libres.
 - [3Blue1Brown](https://www.youtube.com/c/3blue1brown) et [Numberphile](https://www.youtube.com/user/Numberphile), des chaines Youtube pour les plus curieux.
 
 ## A imprimer
@@ -82,4 +87,4 @@ Il n'y a pas de prérequis.
 Le vendredi après midi, à la [médiathèque Pierresvives](https://pierresvives.herault.fr/) (hors vacances scolaires).
 {{< /spoiler >}}
 
-{{< cta cta_text="Commencer la formation ✅" cta_link="mailto:michel@mathsetmaryam.fr?subject=Prépa Mathématiques">}}
+{{< cta cta_text="Commencer la formation ✅" cta_link="mailto:michel@mathsetmaryam.fr?subject=Mathématiques">}}

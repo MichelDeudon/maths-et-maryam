@@ -1,15 +1,22 @@
 ---
-title: Aide aux devoirs et soutien scolaire
-date: '2024-07-05'
+title: Soutien scolaire à Montpellier
+date: '2025-09-10'
 type: book
 weight: 10
 highlight: true
 tags:
-- Aide au devoir Montpellier
-- Aide en mathématiques
-- Association cours de maths
-- Cours de maths Montpellier
-- Soutien scolaire Montpellier
+  - soutien scolaire montpellier
+  - cours maths montpellier
+  - soutien mathématiques montpellier
+  - prof maths montpellier
+  - aide aux devoirs montpellier
+  - math montpellier
+  - aide devoir montpellier
+  - tuteur
+  - accompagnement scolaire montpellier
+  - aide en math
+  - soutien math
+  - perfectionnement scolaire montpellier
 ---
 
 Pour bien préparer son année.
@@ -41,12 +48,15 @@ De la primaire au collège, lycée et études supérieures (prépa, licence, mas
 {{< figure src="assos/pre-rentree.png" caption="Supports de communication pour les stages de pré-rentrée.">}}
 -->
 
-## Emploi du temps 2024-2025
+## Emploi du temps 2026-2027
 
-📅 <b>Mercredi</b> de 15h à 18h, à la [Médiathèque Pierresvives](https://pierresvives.herault.fr/663-horaires-d-ouverture.htm) (lycée). <br>
-📅 <b>Jeudi</b> de 17h à 18h, à la [Maison Pour Tous L. Feuillade](https://www.montpellier.fr/structure/1788/240-maison-pour-tous-louis-feuillade-structure.htm) (primaire). <br>
+<!-- 
+📅 <b>Mercredi</b> de 17h à 19h, à la [Médiathèque Pierresvives](https://pierresvives.herault.fr/663-horaires-d-ouverture.htm) (lycée). <br>
 📅 <b>Jeudi</b> de 18h à 19h, à la [Maison Pour Tous L. Feuillade](https://www.montpellier.fr/structure/1788/240-maison-pour-tous-louis-feuillade-structure.htm) (collège). <br>
-📅 <b>Vendredi</b> de 16h à 19h, à la [Médiathèque Pierresvives](https://pierresvives.herault.fr/663-horaires-d-ouverture.htm) (lycée). <br>
+📅 <b>Jeudi</b> de 17h à 18h, à la [Maison Pour Tous L. Feuillade](https://www.montpellier.fr/structure/1788/240-maison-pour-tous-louis-feuillade-structure.htm) (primaire). <br>
+-->
+📅 <b>Mercredi</b> de 17h à 19h, à la [Médiathèque Pierresvives](https://pierresvives.herault.fr/663-horaires-d-ouverture.htm) (3e + lycée). <br>
+
 
 ## Les avantages de Maths et Maryam
 
@@ -61,11 +71,11 @@ L'objectif du <b>tutorat</b> est d'encourager l'<b>entraide</b> et l'idée d'<b>
 ## FAQ
 
 {{< spoiler text="Combien ça coûte?" >}}
-Les stages et le soutien scolaire sont gratuits pour les élèves tuteurs, à prix libres pour les parents. Vous pouvez nous soutenir financièrement sur [Helloasso](https://www.helloasso.com/associations/maths-et-maryam/formulaires/2).
+Les stages et le soutien scolaire à prix libres. Vous pouvez nous soutenir financièrement sur [Helloasso](https://www.helloasso.com/associations/maths-et-maryam/formulaires/2).
 {{< /spoiler >}}
 
 {{< spoiler text="Comment s'inscrire?" >}}
-Pour les mineurs souhaitant participer aux activités et sorties, complétez et signez notre {{% staticref "u/Adhesion.pdf" %}}demande d'adhésion à l'association{{% /staticref %}} auprès de Morgann ou Michel.
+Pour les mineurs souhaitant participer aux activités et sorties, complétez et signez la [feuille d'adhésion à l'association](https://www.mathsetmaryam.fr/u/Adhesion.pdf).
 {{< /spoiler >}}
 
 {{< spoiler text="Que dois-je apporter?" >}}

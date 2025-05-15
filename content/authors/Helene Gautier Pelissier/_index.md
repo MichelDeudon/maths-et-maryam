@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position
-role: Professeure agrégée en sciences et techniques médico sociales.
+role: Professeure agrégée en sciences et techniques médico sociales
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry
-    url: "https://www.univ-montp3.fr/"
+  - name: Université Paul Valéry / UFR6
+    url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.

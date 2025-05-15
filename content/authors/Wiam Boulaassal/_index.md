@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position
-role: Élève-Tutrice
+role: Étudiante
 
 # Organizations/Affiliations
 organizations:
-  - name: Lycée Jean Monnet
-    url: 'https://jean-monnet-montpellier.mon-ent-occitanie.fr/'
+  - name: Université Paul Valéry
+    url: 'https://www.umpv.fr'
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.
@@ -29,11 +29,11 @@ bio: Short bio.
 #  - Interet 2
 #  - Interet 3
 
-#education:
-#  courses:
-#    - course: Baccalauréat Scientifique
-#      institution: Lycée Jean Monnet
-#      year: 2025
+education:
+  courses:
+    - course: Baccalauréat scientifique
+      institution: Lycée Jean Monnet
+      year: 2025
 
 # Social/Academic Networking
 #social:

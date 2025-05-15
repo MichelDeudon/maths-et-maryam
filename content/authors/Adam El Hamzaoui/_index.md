@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position
-role: Élève-Tuteur
+role: Étudiant
 
 # Organizations/Affiliations
 organizations:
-  - name: Lycée Frédéric Bazille - Agropolis
-    url: 'https://epl.montpellier-orb-herault.educagri.fr/lycee-bazille'
+  - name: Université de Montpellier
+    url: 'https://www.umontpellier.fr/'
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.
@@ -29,11 +29,11 @@ bio: Short bio.
 #  - Interet 2
 #  - Interet 3
 
-#education:
-#  courses:
-#    - course: Baccalauréat Scientifique
-#      institution: Lycée Frédéric Bazille - Agropolis
-#      year: 2025
+education:
+  courses:
+    - course: Baccalauréat scientifique
+      institution: Lycée Frédéric Bazille - Agropolis
+      year: 2025
 
 # Social/Academic Networking
 #social:
@@ -50,4 +50,4 @@ user_groups:
   - Eleves Tuteurs
 ---
 
-Bonjour! Je m'appelle Adam.
+Bonjour! Je m'appelle Adam. Je suis en [Licence 2 SVSE](https://sciences.edu.umontpellier.fr/offre-de-formation-de-la-faculte-des-sciences/offre-de-formation-sciences-de-la-vie/licence-sciences-de-la-vie-en-biologie-ecologie/) (Sciences de la Vie, Santé, Environnement) à l'Université de Montpellier.

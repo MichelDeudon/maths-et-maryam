@@ -4,7 +4,14 @@ date: '2023-01-10'
 type: book
 weight: 20
 tags:
-  - Roller Dance
+  - cours de roller montpellier
+  - leçon de roller
+  - math roller
+  - roller dance
+  - roller dance montpellier
+  - roller debutant
+  - roller disco montpellier
+  - roller montpellier
 ---
 
 Séance type de roller danse.
@@ -13,11 +20,15 @@ Séance type de roller danse.
 
 Les entrainements et spectacles de roller danse ont pour objectif de permettre aux jeunes de progresser en roller et se divertir, tout en développant leur technique, leur style, leur confiance en soi et l'esprit d'équipe.
 
-{{< cta cta_text="Voir notre carnet de niveaux." cta_link="https://www.mathsetmaryam.fr/u/Roller-Danse-Carnet.pdf" >}}
+### Public
 
-## Date et lieu
+<i>Ouvert à tous</i> : débutant, intermédiaire, avancé, à partir de 6 ans. 🌸
 
-📅 <b> Les vendredi, de 18h30 à 20h </b><br>
+Une équipe de [roller dance à Montpellier](https://www.mathsetmaryam.fr/c/roller/), qui promeut la solidarité du quartier la Paillade, le talent des jeunes et les valeurs du sport. Les sessions se déclinent sous formes d'activités en fonction de la météo et de l'humeur des participants.
+
+### Dates et lieu
+
+📅 En été. <br>
 📍 [Esplanade de l'egalité](https://g.page/r/CV0JpobxDzTwEBM/review), devant la médiathèque Pierresvives, 34080 Montpellier.
 
 ## Autorisation parentale
@@ -36,4 +47,4 @@ Nous organisons des évaluations et remises de bandeaux plusieurs fois dans l'an
 
 {{< figure src="roller/Roller-Bandeau-Jaune-Vert-Bleu.png" caption="Épreuves du [bandeau jaune et vert](https://www.mathsetmaryam.fr/u/Roller-Danse-Carnet.pdf) (premier et deuxième niveaux).">}}
 
-{{< cta cta_text="Télécharger notre carnet de niveaux." cta_link="https://www.mathsetmaryam.fr/u/Roller-Danse-Carnet.pdf" >}}
+{{< cta cta_text="Télécharger notre carnet de niveaux" cta_link="https://www.mathsetmaryam.fr/u/Roller-Danse-Carnet.pdf" >}}

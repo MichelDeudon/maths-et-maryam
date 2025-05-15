@@ -5,12 +5,11 @@ summary: Formation à la transition sociale et écologique visant à interroger 
 date: '2024-03-08'
 type: book
 tags:
-  - Réseaux Sociaux
-  - Intelligence Artificielle
-  - Désinformation
-  - Nouveaux Imaginaires
-  - Santé
-  - Prévention écrans
+  - histoire du digital
+  - pollution invisible
+  - biais du survivant
+  - biais de surconfiance
+  - récits de la transition
 image:
   placement: 1
   focal_point: 'Smart'

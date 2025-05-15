@@ -2,14 +2,8 @@
 title: Algèbre II
 date: '2023-01-23'
 type: book
-weight: 10
+weight: 60
 math: true
-tags:
-  - Algebre linéaire
-  - Réduction de dimension
-  - Analyse en composante principale
-  - Factorisation de matrices
-  - Décomposition en valeurs singulières
 ---
 
 Algèbre bilinéaire et analyse en composante principale.
@@ -37,7 +31,7 @@ Algèbre bilinéaire et analyse en composante principale.
 
 <b>4 L’ACP en pratique</b>
 - 4.1 Prétraitement des données
-- 4.2 Pseudo code
+- 4.2 Pseudo code / pca maths
 - 4.3 Notion de similarité
 
 <b>5 Autres méthodes de factorisation matricielle</b>

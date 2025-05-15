@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position
-role: Co-président
+role: Étudiant et co-président
 
 # Organizations/Affiliations
 organizations:
-  - name: Lycée Joffre
-    url: 'https://lycee-joffre-montpellier.mon-ent-occitanie.fr/'
+  - name: Ecole d'aviation
+    url: ''
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.
@@ -31,9 +31,9 @@ interests:
 
 education:
   courses:
-    - course: Baccalauréat Scientifique
+    - course: Baccalauréat scientifique
       institution: Lycée Joffre
-      year:
+      year: 2025
     - course: Brevet d'Initiation Aéronautique
       institution: Aéroclub de l'Hérault
       year:
@@ -42,10 +42,10 @@ education:
       year:
 
 # Social/Academic Networking
-social:
-  - icon: envelope
-    icon_pack: fas
-    link: 'mailto:anas@mathsetmaryam.fr?subject=Contact'
+#social:
+#  - icon: envelope
+#    icon_pack: fas
+#    link: 'mailto:anas@mathsetmaryam.fr?subject=Contact'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
@@ -56,7 +56,7 @@ user_groups:
   - Eleves Tuteurs
 ---
 
-Bonjour! Je m'appelle Anas, je suis en terminale générale au [lycée Joffre](https://lycee-joffre-montpellier.mon-ent-occitanie.fr/) et je suis pleinement engagé dans des actions de solidarité et d'entraide à Montpellier.
+Bonjour! Je m'appelle Anas, je suis en formation à Perpignan pour devenir pilote de ligne et je suis pleinement engagé dans des actions de solidarité et d'entraide à Montpellier.
 Je pratique la natation depuis 10 ans. Ce sport m'a inculqué la persévérance, le dépassement de soi et la gestion du temps, des qualités qui se reflètent dans tous les aspects de ma vie. Je suis également impliqué en tant qu'arbitre officiel au sein du [Montpellier Handball Club](https://www.montpellierhandball.com/accueil) (MHB). Cette expérience m'a permis de développer des compétences en leadership, en prise de décision et en gestion des conflits, tout en contribuant au dynamisme et à l'esprit d'équipe. 
 
 Je suis certifié [PSC](https://www.croix-rouge.fr/formations), [PSE1](https://competence.croix-rouge.fr/formation/premiers-secours-en-equipe-de-niveau-1-pse1/) et [PSE2](https://competence.croix-rouge.fr/formation/premiers-secours-en-equipe-de-niveau-2-pse2/), ce qui me permet d'intervenir en tant que secouriste et équipier secouriste auprès de la [Croix-Rouge](https://www.croix-rouge.fr/) (interventions dirigées par l'UL de Montpellier et la DT de l'Hérault à Grabel, missions sociales d'aide à la personne).

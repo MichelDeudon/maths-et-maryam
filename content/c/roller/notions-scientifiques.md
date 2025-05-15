@@ -4,11 +4,14 @@ date: '2024-07-09'
 type: book
 weight: 50
 tags:
-  - Aide en mathématiques
-  - Cours de maths Montpellier
-  - Association cours de maths
-  - Aide au devoir Montpellier
-  - Soutien scolaire Montpellier
+  - cours de roller montpellier
+  - leçon de roller
+  - math roller
+  - roller dance
+  - roller dance montpellier
+  - roller debutant
+  - roller disco montpellier
+  - roller montpellier
 ---
 
 Vues en roller danse.
@@ -36,7 +39,7 @@ Apprendre à avancer, reculer ou encore freiner permet d'aborder des notions de 
 
 Alors que la notion de suite pose des difficultés aux étudiants en lycée, le roller permet de voir, de manière concrète, quelques notions de <b>mathématiques discrètes comme les suites</b> des nombres paires / impaires ou encore d'étudier des distances à parcourir en fonction du nombre de plots.
 
-Exemple d'exercice: Nous espaçons des plots de 50 cm pour apprendre à slalomer. À quelle distance correspondent 7 plots? Combien de plots faut-il pour atteindre 12m? Si Souheila franchit les 10 plots en 30 secondes, quelle est sa vitesse en m/s? Exprimer ce résultat en km/h. Comparer cette vitesse à celle d'une petite brise (voir l'[échelle de Beaufort](https://meteofrance.com/sites/meteofrance.com/files/styles/free_crop/public/images/editorial/echelle_beaufort_0.jpg?itok=lOWmq1cI)).
+Exemple d'exercice: Nous espaçons des plots de 50 cm pour apprendre à slalomer. À quelle distance correspondent 7 plots? Combien de plots faut-il pour atteindre 12m? Si Souheila franchit les 10 plots en 30 secondes, quelle est sa vitesse en m/s? Exprimer ce résultat en km/h. Comparer cette vitesse à celle d'une petite brise (voir l'[échelle de Beaufort](https://meteofrance.com/sites/default/files/styles/free_crop/public/images/editorial/echelle-de-beaufort.jpg)).
 
 ## Mécanique et cinématique
 
