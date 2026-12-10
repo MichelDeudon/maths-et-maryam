@@ -55,5 +55,3 @@ Facebook rachète Instagram (2012) et Whatsapp (2014), puis devient Meta en 2021
 On parle de transformation numérique, de fracture numérique, de numérique responsable... dans quel contexte social et écologique?
 
 {{< figure src="numeco/media-fr.png" caption="Paysage des médias en France. Qui détient quoi?">}}
-
-Qui/quoi se cache derrière le <b>numérique</b> (ce qui relève des nombres d'après le Larousse, en anglais digital)? Par exemple qui/quoi se cache derrière la [levée de fonds de 105 millions d'euros de la startup Mistral.ai](https://www.maddyness.com/2023/06/13/mistral-levee-de-fonds-105-millions-artificielle-generative/) en 2023?
