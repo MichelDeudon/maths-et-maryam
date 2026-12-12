@@ -22,8 +22,8 @@ bio: Mes intérêts de recherche incluent l'écologie, la psychologie et l'appre
 
 interests:
   - Educ Pop
-  - Art et Science
   - Roller Dance
+  - Science
 
 education:
   courses:

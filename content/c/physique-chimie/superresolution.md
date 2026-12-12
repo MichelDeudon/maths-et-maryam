@@ -29,11 +29,11 @@ En septembre 2019, après la [levée de fonds avec McKinsey et Co](https://www.c
 
 ## De Proba-V à Sentinel-2
 
-Avec le Brexit et le Covid, je suis rentré en France. Le 06/04/2020, l’agence spatiale européenne (ESA) a lancé un concours sur l’utilisation des images satellites en lien avec la crise COVID-19. Chaque semaine, un prix de 1 000 € était décerné et les gagnants avaient l'opportunité de passer à l'échelle.
+Avec le Brexit et le Covid, je suis rentré en France. Le 06/04/2020, l’agence spatiale européenne (ESA), en partenariat avec un consortium d'entreprises, a lancé un concours sur l’utilisation des images satellites en lien avec la crise COVID-19. Chaque semaine, un prix de 1 000 € était décerné et les gagnants avaient l'opportunité de passer à l'échelle.
 
-Ma preuve de concept a fini [3e dans le classement final](https://medium.com/sentinel-hub/race-upscaling-competition-results-8a339bb8c942), et n'a en conséquence pas été retenu, seul les deux premiers projets ont été séléctionnés pour le dashboard final pour la Commission Européenne. Le projet coup de coeur a été développé par Henrik Fisser à la fin de son stage chez Brockmann Consult, organisation partenaire du concours pour ESA (potentiel conflit d'intérêts).
+Ma preuve de concept a fini [3e dans le classement final](https://medium.com/sentinel-hub/race-upscaling-competition-results-8a339bb8c942) mais seul les deux premiers projets ont été séléctionnés pour le dashboard final pour la Commission Européenne. Le projet coup de coeur a été développé par Henrik Fisser à la fin de son stage de master (oct 2019-fev 2020) chez Brockmann Consult, une organisation partenaire du concours.
 
-Mon idée et mes algorithmes étaient initialement motivés par la décennie des Nations Unies sur les sciences océaniques pour le développement durable (2021-2030, [UNESCO](https://fr.unesco.org/ocean-decade)), le besoin de sensibiliser à l’environnement marin, et protéger les zones maritimes et les Océans, mais le Covid a détourné l'attention des préoccupations écologiques. J'ai fini par reprendre des études en septembre 2020, au Collège des Ingénieurs, pour m'assurer une source de revenues minimum.
+Mon idée et mes algorithmes étaient initialement motivés par la décennie des Nations Unies sur les sciences océaniques pour le développement durable (2021-2030, [UNESCO](https://fr.unesco.org/ocean-decade)), le besoin de sensibiliser à l’environnement marin, et protéger les zones maritimes et les Océans.
 
 {{< figure src="super-resolution/img4.png" caption="Venise sans les bateaux. [Cnes.fr](https://spacegate.cnes.fr/fr/covid-19-venise-sans-les-bateaux). 6 mai 2020.">}}
 

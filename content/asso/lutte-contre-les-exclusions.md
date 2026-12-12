@@ -29,11 +29,11 @@ L'objectif de cet enseignement est de voir les différents acteurs dans le cadre
 
 ### En quelques mots
 
-L'association GSC est une association de quartier, par opposition à une antenne locale. Sa force réside dans sa proximité avec les habitant.e.s et s'explique en partie par le fait que l'association est faite d'habitant.e.s du quartier, comme Aziz Khallouki (directeur) ou [Morgann Raillecove](https://www.mathsetmaryam.fr/author/morgann-raillecove/) (Kapseuse à l'association l'AFEV).
+L'association GSC est une association de quartier, par opposition à une antenne locale. Sa force réside dans sa proximité avec les habitant.e.s et s'explique en partie par le fait que l'association est faite d'habitant.e.s du quartier, comme Aziz Khallouki (directeur) ou [Morgann Raillecove](https://www.mathsetmaryam.fr/author/morgann-raillecove/) (ancienne Kapseuse à l'association l'AFEV).
 
 {{< figure src="assos/Sortie-Gibert-Joseph.jpg" caption="Sortie en septembre 2023 à la librairie Gibert Joseph avec [Morgann Raillecove](https://www.mathsetmaryam.fr/author/morgann-raillecove/) et l'association GSC.">}}
 
-L'association GSC est une des rares associations ouverte l’été pour proposer des activités aux familles qui ne peuvent pas partir en vacances. Grâce aux [cartes été jeunes](https://www.montpellier.fr/1830-carte-ete-jeunes.htm), l'association assure une programmation culturelle et sportive en juillet et en août pour une centaine de bénéficiaires: 
+L'association GSC est une des rares associations ouverte l’été pour proposer des activités aux familles qui ne peuvent pas partir en vacances. Grâce aux cartes été jeunes, l'association assure une programmation culturelle et sportive en juillet et en août pour une centaine de bénéficiaires: 
 - <b>Sorties culturelles</b> : Au Musée Fabre, au MOCO, sortie Street Art, Cinéma, soirée Pizza et Film, visite de Planète Océan, d'une librairie, etc.
 - <b>Activités sportives</b> : Journée à la piscine Olympique, Futsal, Escalade, Patinoire à Vegapolis, [sorties roller](https://www.mathsetmaryam.fr/c/roller/), etc.
 - <b>Autre</b> : Sortie à Aqualand, Laser Game, Trampoline, Bowling, ateliers de lecture, [stage de pré-rentrée](https://www.mathsetmaryam.fr/asso/soutien-scolaire-montpellier/), etc.
@@ -44,7 +44,7 @@ Par comparaison, les antennes locales présentes à La Mosson disposent de moyen
 
 ### Des actions concrètes
 
-En juin 2023, dans le cadre du programme [Cités éducatives](https://agence-cohesion-territoires.gouv.fr/cites-educatives-76) visant à renforcer l’accompagnement des jeunes et enfants de 3 ans à 25 ans, l'association GSC a co-animé un atelier préventif intitulé <i>Les Jeunes et les Réseaux Sociaux</i> au Centre Social CAF de la Paillade <i>l’île aux familles</i>. L'atelier a donné lieu à [des propositions concrètes](https://www.mathsetmaryam.fr/u/Temoignages-reseaux-sociaux-Montpellier-juin-2023.pdf): Un jeune sur deux proposait de faire plus de sport ! De nombreux jeunes ont également exprimé leur souhait de sortir plus et faire des rencontres.
+En juin 2023, dans le cadre du programme [Cités éducatives](https://www.montpellier.fr/actions/competences/petite-enfance-education/education-3-11-ans/ambitions-educatives-de-la-ville/cite-educative) visant à renforcer l’accompagnement des jeunes et enfants de 3 ans à 25 ans, l'association GSC a co-animé un atelier préventif intitulé <i>Les Jeunes et les Réseaux Sociaux</i> au Centre Social CAF de la Paillade <i>l’île aux familles</i>. L'atelier a donné lieu à [des propositions concrètes](https://www.mathsetmaryam.fr/u/Temoignages-reseaux-sociaux-Montpellier-juin-2023.pdf): Un jeune sur deux proposait de faire plus de sport ! De nombreux jeunes ont également exprimé leur souhait de sortir plus et faire des rencontres.
 
 👉 Les activités culturelles et sportives proposées pendant l'été ont été <b>co-construites</b> avec les jeunes et leurs familles.
 

@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Animatrice et co-présidente
+role: Médiatrice et co-présidente
 
 # Organizations/Affiliations
 organizations:

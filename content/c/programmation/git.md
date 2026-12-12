@@ -11,7 +11,7 @@ Pour suivre les modifications d'un projet et collaborer.
 
 Je me souviens de la première fois que j'ai ouvert un terminal, j'avais l'impression d'être sur le point de pirater le monde 🐱‍💻 Avec le temps et la pratique, j'ai compris les concepts clés derrière Git et je me sens plus à l'aise de travailler avec pour développer et suivre des projets et collaborer avec d'autres personnes. J'ai écrit ce tuto au moment où j'ai postulé chez Vinted pour un poste en science des données et j'ai décidé de le partager car c'est peut-être ce que vous recherchez, un <b>guide pratique pour maîtriser Framagit en 7 étapes</b> 😊.
 
-{{< figure src="git/blog-git-1.jpg" caption="git/Photo de Tatiana Syrikova sur Pexels" numbered="true" >}}
+{{< figure src="git/blog-git-1.jpg" caption="Photo de Tatiana Syrikova sur Pexels" numbered="true" >}}
 
 ## C'est quoi Git, Github, Framagit... ?
 
@@ -72,7 +72,7 @@ git diff
 
 Cela montrera les changements par rapport au commit précédent (ce qui a été ajouté, supprimé ou modifié). Vous pouvez en outre spécifier des branches ou des commits pour modifier le résultat par défaut.
 
-{{< figure src="git/blog-git-2.jpg" caption="git/Photo de James Wheeler sur Pexels" numbered="true" >}}
+{{< figure src="git/blog-git-2.jpg" caption="Photo de James Wheeler sur Pexels" numbered="true" >}}
 
 ### 4. Apporter des modifications et les valider
 
@@ -127,7 +127,7 @@ git checkout feature/x
 git checkout commit_id
 ```
 
-{{< figure src="git/blog-git-3.jpg" caption="git/Photo de Leah Kelley sur Pexels" numbered="true" >}}
+{{< figure src="git/blog-git-3.jpg" caption="Photo de Leah Kelley sur Pexels" numbered="true" >}}
 
 Chaque branche a tendance à diverger naturellement avec des caractéristiques différentes. Vous pouvez reconstituer leur historique de développement en « fusionnant » les branches, c'est-à-dire en incorporant les changements d'une branche à l'autre. Par défaut,
 
@@ -193,9 +193,8 @@ git tag [label] [commit]
 
 Vous avez terminé avec ce cours, bravo ! Vous êtes prêt à collaborer avec des personnes du monde entier. N'oubliez pas qu'il faut du temps et de la pratique pour maîtriser un outil comme Git et si vous souhaitez aller plus loin, consultez la référence ci-dessous ou demandez simplement de l'aide autour de vous.
 
-{{< figure src="git/blog-git-4.png" caption="git/Visual Git Cheatsheet par Andrew Perterson" numbered="true" >}}
+{{< figure src="git/blog-git-4.png" caption="Visual Git Cheatsheet par Andrew Perterson" numbered="true" >}}
 
 [1] [Documentation Git](https://git-scm.com/doc) <br>
-[2] [Framagit Git Cheatsheet](https://training.Framagit.com/downloads/Framagit-git-cheat-sheet/) <br>
-[3] [Visual Git Cheatsheet](https://ndpsoftware.com/git-cheatsheet.html) <br>
-[4] [Vinted Proper Git](https://vinted.engineering/2015/01/02/proper-git/)
+[2] [Visual Git Cheatsheet](https://ndpsoftware.com/git-cheatsheet.html) <br>
+[3] [Vinted Proper Git](https://vinted.engineering/2015/01/02/proper-git/)
