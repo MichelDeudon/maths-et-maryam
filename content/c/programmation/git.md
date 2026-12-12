@@ -1,22 +1,23 @@
 ---
-title: Cours sur Github pour data scientists
-date: 2022-01-24
-tags:
-- Github data
-- Cours Github
+title: Cours Git
+date: '2026-12-12'
+type: book
+weight: 30
 ---
 
-De A à Z, tout ce que vous devez savoir.
+Pour suivre les modifications d'un projet et collaborer.
 
 <!--more-->
 
-J'ai toujours eu un syndrome de l'imposteur en travaillant sur Github, jusqu'à récemment. Je me souviens de la première fois que j'ai ouvert un terminal, j'avais l'impression d'être sur le point de pirater le monde 🐱‍💻 Avec le temps et la pratique, j'ai finalement compris les concepts clés derrière Github. Maintenant, je me sens plus à l'aise de travailler avec des ingénieurs et des développeurs ou d'encadrer des pairs, et c'est amusant. J'ai écrit ce tuto au moment où j'ai postulé chez Vinted pour un poste en science des données et j'ai décidé de le partager car c'est peut-être ce que vous recherchez 😊. Super, alors qu'est-ce que Github ?
+Je me souviens de la première fois que j'ai ouvert un terminal, j'avais l'impression d'être sur le point de pirater le monde 🐱‍💻 Avec le temps et la pratique, j'ai compris les concepts clés derrière Git et je me sens plus à l'aise de travailler avec pour développer et suivre des projets et collaborer avec d'autres personnes. J'ai écrit ce tuto au moment où j'ai postulé chez Vinted pour un poste en science des données et j'ai décidé de le partager car c'est peut-être ce que vous recherchez, un <b>guide pratique pour maîtriser Framagit en 7 étapes</b> 😊.
 
 {{< figure src="git/blog-git-1.jpg" caption="git/Photo de Tatiana Syrikova sur Pexels" numbered="true" >}}
 
-Git est un système de contrôle de version, open source, distribué et Github est une plate-forme d'hébergement et de collaboration sur les projets Git. <b>Github aide les gens à collaborer à travers le monde</b> - apprendre, partager, contribuer et construire ensemble en synchronisant le travail sur différentes machines pour résoudre divers types de problèmes liés à l'intelligence artificielle, à l'apprentissage automatique ou à des applications. En d'autres termes, Github est comme un bac à sable distribué et c'est gratuit !
+## C'est quoi Git, Github, Framagit... ?
 
-Que vous travailliez ou que vous postuliez pour un emploi en tant qu'analyste, data scientist ou décisionnaire, développeur, ingénieur, consultant ou manager et que vous ayez besoin d'un rappel sur Github ou que vous en ayez entendu parler et que vous devez l'utiliser pour collaborer, ce <b>guide pratique pour maîtriser Github en 7 étapes</b> est probablement pour vous. Je supposerai seulement que vous avez installé Git et un compte Github, sinon vérifiez [comment installer Git pour votre système d'exploitation](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) (Mac, Windows, Linux/Ubuntu) et [créez un compte Github](https://github.com/) 🚀
+Git est un système de contrôle de version, open source, distribué et Github (Microsoft), Framagit (Framasoft, une association française) est une plate-forme d'hébergement et de collaboration sur les projets Git. <b>Framagit aide les gens à collaborer à travers le monde</b> - apprendre, partager, contribuer et construire ensemble en synchronisant le travail sur différentes machines pour résoudre divers types de problèmes et applications. En d'autres termes, Framagit est comme un bac à sable distribué et c'est gratuit !
+
+Commencez par [installer Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) pour votre système d'exploitration (Mac, Windows, Linux/Ubuntu) et [créez un compte gratuit sur Framagit](https://Framagit.com/) 🚀
 
 Avant de plonger dans des cas d'utilisation pratiques et des commandes Git, voici un peu de <b>terminologie</b> anglaise pour vous familiariser avec les concepts :
 
@@ -47,13 +48,13 @@ git help
 
 ### 2. Démarrer une zone de travail
 
-Maintenant que vos dossiers locaux sont configurés, vous pouvez créer un projet sur Github et le cloner (télécharger) localement avec
+Maintenant que vos dossiers locaux sont configurés, vous pouvez créer un projet sur Framagit et le cloner (télécharger) localement avec
 
 ```sh
 git clone "url"
 ```
 
-Le fichier <b>.gitignore</b> est utile pour exclure les fichiers du suivi avec Git, tels que les informations d'identification, les jetons ou les données. Vous pouvez trouver des modèles sur [github.com/github/gitignore](https://github.com/github/gitignore).
+Le fichier <b>.gitignore</b> est utile pour exclure les fichiers du suivi avec Git, tels que les informations d'identification, les jetons ou les données. Vous pouvez trouver des modèles sur [Github.com/Github/gitignore](https://Github.com/Github/gitignore).
 
 ### 3. Examiner l'historique et l'état du dossier de travail
 
@@ -101,7 +102,7 @@ La dernière étape pour enregistrer les changements dans votre historique de ve
 git commit -m "message descriptif"
 ```
 
-Votre message doit contenir des informations spécifiques, [ce que font les changements, pas ce que vous avez fait pour le changement](https://vinted.engineering/2015/01/02/proper-git/) (par exemple, <i>"bug corrigé”</i> 🙈). Demandez-vous si d'autres personnes ou vous-même dans 6 mois comprendront de quoi il s'agit sans regarder le code ? Envisagez de diviser un grand commit en plusieurs commits si cela facilite la compréhension et n'oubliez pas que Github est un outil de collaboration et doit être utilisé comme tel.
+Votre message doit contenir des informations spécifiques, [ce que font les changements, pas ce que vous avez fait pour le changement](https://vinted.engineering/2015/01/02/proper-git/) (par exemple, <i>"bug corrigé”</i> 🙈). Demandez-vous si d'autres personnes ou vous-même dans 6 mois comprendront de quoi il s'agit sans regarder le code ? Envisagez de diviser un grand commit en plusieurs commits si cela facilite la compréhension et n'oubliez pas que Framagit est un outil de collaboration et doit être utilisé comme tel.
 
 ### 5. Se balancer de branche en branche
 
@@ -164,7 +165,7 @@ Ensuite, vous devez réellement fusionner ces branches de suivi à distance dans
 git pull origin feature/x
 ```
 
-en tant que combinaison de `git fetch` et `git merge` pour obtenir les modifications du dossier distant. Si vous avez de la chance, tout a bien fonctionné. Sinon, si `git merge` renvoie <i>"Automatic merge failed; fix conflicts and then commit the result"</i>, cela signifie que votre ami et vous avez tous les deux modifié le même code et que les conflits doivent être résolus manuellement. Dans ce cas, `git status` vous aidera à trouver quels fichiers sont modifiés sur les deux branches et git diff vous montrera où se trouvent les conflits. Ceux-ci sont marqués et délimités dans le code par `>>>>`, `====`, `<<<<` ce qui facilite la détection et la modification avec un éditeur de texte, jusqu'à ce que tous les conflits soient résolus. Lorsque vous avez terminé, votre branche de travail locale est à jour avec tous les nouveaux commits de la branche distante correspondante sur GitHub.
+en tant que combinaison de `git fetch` et `git merge` pour obtenir les modifications du dossier distant. Si vous avez de la chance, tout a bien fonctionné. Sinon, si `git merge` renvoie <i>"Automatic merge failed; fix conflicts and then commit the result"</i>, cela signifie que votre ami et vous avez tous les deux modifié le même code et que les conflits doivent être résolus manuellement. Dans ce cas, `git status` vous aidera à trouver quels fichiers sont modifiés sur les deux branches et git diff vous montrera où se trouvent les conflits. Ceux-ci sont marqués et délimités dans le code par `>>>>`, `====`, `<<<<` ce qui facilite la détection et la modification avec un éditeur de texte, jusqu'à ce que tous les conflits soient résolus. Lorsque vous avez terminé, votre branche de travail locale est à jour avec tous les nouveaux commits de la branche distante correspondante sur Framagit.
 
 Enfin, vous pouvez envoyer votre commit au dossier distant et prendre une collation. Félicitations!
 
@@ -190,11 +191,11 @@ git tag [label] [commit]
 
 ## Derniers mots
 
-Vous avez terminé avec ce cours, bravo ! Vous êtes prêt à collaborer avec des personnes du monde entier. N'oubliez pas qu'il faut du temps et de la pratique pour maîtriser un outil comme Github et si vous souhaitez aller plus loin, consultez la référence ci-dessous ou demandez simplement de l'aide autour de vous.
+Vous avez terminé avec ce cours, bravo ! Vous êtes prêt à collaborer avec des personnes du monde entier. N'oubliez pas qu'il faut du temps et de la pratique pour maîtriser un outil comme Git et si vous souhaitez aller plus loin, consultez la référence ci-dessous ou demandez simplement de l'aide autour de vous.
 
 {{< figure src="git/blog-git-4.png" caption="git/Visual Git Cheatsheet par Andrew Perterson" numbered="true" >}}
 
 [1] [Documentation Git](https://git-scm.com/doc) <br>
-[2] [GitHub Git Cheatsheet](https://training.github.com/downloads/github-git-cheat-sheet/) <br>
+[2] [Framagit Git Cheatsheet](https://training.Framagit.com/downloads/Framagit-git-cheat-sheet/) <br>
 [3] [Visual Git Cheatsheet](https://ndpsoftware.com/git-cheatsheet.html) <br>
 [4] [Vinted Proper Git](https://vinted.engineering/2015/01/02/proper-git/)

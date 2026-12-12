@@ -1,8 +1,8 @@
 ---
-title: Prépa Anglais
+title: Anglais
 linkTitle: Anglais
 summary: Cours collectifs d'anglais et soutien scolaire de la primaire au lycée, à Montpellier. Vocabulaire, grammaire, pratique. Soutien dans les démarches pour étudier ou travailler à l'étranger.
-date: '2022-04-09'
+date: '2026-09-16'
 type: book
 tags:
   - Anglais

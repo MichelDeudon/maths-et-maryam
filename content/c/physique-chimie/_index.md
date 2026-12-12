@@ -1,8 +1,8 @@
 ---
-title: Prépa Physique Chimie
+title: Physique Chimie
 linkTitle: Physique-Chimie
 summary: Cours collectifs de physique chimie et soutien scolaire de la primaire au lycée, à Montpellier. Cours sur le biomimétisme et l'observation de la Terre (Earth observation).
-date: '2023-04-10'
+date: '2026-09-14'
 type: book
 tags:
   - Brevet
@@ -63,4 +63,4 @@ Il n'y a pas de prérequis.
 Le vendredi après midi, à la [médiathèque Pierresvives](https://pierresvives.herault.fr/) (hors vacances scolaires).
 {{< /spoiler >}}
 
-{{< cta cta_text="Commencer la formation ✅" cta_link="mailto:michel@mathsetmaryam.fr?subject=Prépa Physique Chimie">}}
+{{< cta cta_text="Commencer la formation ✅" cta_link="mailto:michel@mathsetmaryam.fr?subject=Physique Chimie">}}

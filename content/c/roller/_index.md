@@ -2,7 +2,7 @@
 title: Roller Dance Montpellier
 linkTitle: Roller Dance
 summary: Initiation au roller dance à Montpellier et découverte du slalom, roller freeride, roller freestyle. Tutoriels, entrainements et spectacles de roller, le vendredi, à partir de 6 ans. 
-date: '2024-07-18'
+date: '2026-11-30'
 type: book
 tags:
   - Roller Dance Montpellier

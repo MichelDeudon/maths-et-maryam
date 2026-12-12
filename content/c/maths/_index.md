@@ -1,8 +1,8 @@
 ---
-title: Prépa Mathématiques
+title: Mathématiques
 linkTitle: Maths
 summary: Cours collectifs de mathématiques et soutien scolaire de la primaire au lycée, à Montpellier. Cours d'analyse, d'algèbre, géométrie, statistiques et programmation Python.
-date: '2023-04-11'
+date: '2026-09-15'
 type: book
 image:
 tags:
@@ -83,4 +83,4 @@ Il n'y a pas de prérequis.
 Le vendredi après midi, à la [médiathèque Pierresvives](https://pierresvives.herault.fr/) (hors vacances scolaires).
 {{< /spoiler >}}
 
-{{< cta cta_text="Commencer la formation ✅" cta_link="mailto:michel@mathsetmaryam.fr?subject=Prépa Mathématiques">}}
+{{< cta cta_text="Commencer la formation ✅" cta_link="mailto:michel@mathsetmaryam.fr?subject=Mathématiques">}}
