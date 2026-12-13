@@ -25,8 +25,7 @@ organizations:
 bio: Short bio.
 
 interests:
-  - Numérique
-  - Écologie
+  - Numérique et écologie
   - Sciences de l'éducation
 
 education:

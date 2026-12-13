@@ -25,9 +25,9 @@ organizations:
 bio: Short bio.
 
 interests:
+  - Recherche
   - Mathématiques
   - Géométrie et systèmes dynamiques
-  - Recherche
   - Enseignement
   - Médiation scientifique
 
@@ -61,4 +61,4 @@ user_groups:
   - Membres d'Honneur
 ---
 
-Bonjour! Je m'appelle Barbara. Je suis enseignante chercheuse universitaire et marraine de l'association Maths et Maryam depuis 2024.
+Bonjour! Je m'appelle Barbara. Je suis enseignante chercheuse universitaire et marraine de l'association Maths et Maryam depuis 2026.

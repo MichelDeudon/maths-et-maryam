@@ -28,6 +28,7 @@ interests:
   - Educ Pop
   - Histoire
   - Théâtre
+  - Animation
 
 education:
   courses:
