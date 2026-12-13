@@ -6,7 +6,7 @@ weight: 60
 
 feature:
 - name: 10+
-  description: Mentors
+  description: Bénévoles
   icon: user-graduate
   icon_pack: fas
 - name: 50+

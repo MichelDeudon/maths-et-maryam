@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professeur agrégé de mathématiques et VP délégué au numérique
+role: Professeur agrégé de mathématiques et VP numérique
 
 # Organizations/Affiliations
 organizations:
