@@ -18,7 +18,7 @@ role: Mathématicienne et professeure des universités
 
 # Organizations/Affiliations
 organizations:
-  - name: Université de Montpellier (UMR IMAG)
+  - name: Université de Montpellier / IMAG
     url: "https://imag.umontpellier.fr/"
 
 # Short bio (displayed in user profile at end of posts)

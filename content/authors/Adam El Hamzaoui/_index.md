@@ -31,7 +31,7 @@ bio: Short bio.
 
 education:
   courses:
-    - course: Baccalauréat Scientifique
+    - course: Baccalauréat scientifique
       institution: Lycée Frédéric Bazille - Agropolis
       year: 2025
 

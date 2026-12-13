@@ -18,7 +18,7 @@ role: Ingénieur de recherche et bénévole
 
 # Organizations/Affiliations
 organizations:
-  - name: Université de Montpellier (UMR Marbec)
+  - name: Université de Montpellier / Marbec
     url: "https://umr-marbec.fr/"
 
 # Short bio (displayed in user profile at end of posts)

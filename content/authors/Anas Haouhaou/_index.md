@@ -31,7 +31,7 @@ interests:
 
 education:
   courses:
-    - course: Baccalauréat Scientifique
+    - course: Baccalauréat scientifique
       institution: Lycée Joffre
       year: 2025
     - course: Brevet d'Initiation Aéronautique
