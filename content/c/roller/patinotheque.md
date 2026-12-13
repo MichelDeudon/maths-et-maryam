@@ -16,11 +16,13 @@ Avec le soutien de la ville de Montpellier.
 
 L’association Maths et Maryam est [lauréate du 1er budget participatif de la ville de Montpellier](https://www.mathsetmaryam.fr/u/BP_Montpellier_avis_favorable.pdf), dont la thématique portait sur la jeunesse et la transition sociale et écologique. Merci pour vos votes pour le projet [Roller Dance Montpellier](https://participer.montpellier.fr/budget-participatif/roller-dance-montpellier) et à la ville de Montpellier pour son soutien. Merci également à Precy de l’asso [Roll School](https://www.rollschool.net/), à l'origine du projet Mosson Urban Glisse il y a 14 ans, pour son soutien à la réalisation du projet.
 
-## A quoi a servi la subvention de la ville ?
+{{< figure src="roller/sortie-roller.jpg" caption="Sortie roller devant <b>Pierresvives</b> pendant l'été 2025.">}}
 
-Les 8296,20 € euros de subventions de la ville de Montpellier ont permis d'acheter 48 paires de rollers, casques, kits complets de protections et sacs/housses (Clic n Roll), afin de sécuriser la pratique de l’activité sportive (roller dance, rando roller, roller slalom) devant la médiathèque Pierresvives et de l’ouvrir à un plus grand nombre.
+## A quoi a servi la subvention ?
 
-## Comment bénéficier des rollers de l'association ?
+Les 8296,20 € euros de subventions de la ville de Montpellier ont permis d'acheter 48 paires de rollers, casques, kits complets de protections et sacs/housses (Clic n Roll), afin de sécuriser la pratique de l’activité sportive (roller dance, rando roller, roller slalom) devant la médiathèque Pierresvives et d'ouvrir l'activité à un plus grand nombre.
+
+## Comment bénéficier des rollers ?
 
 Les bénéficiaires de l’association Maths et Maryam peuvent emprunter les rollers de l'association après avoir completé le formulaire d’adhésion des [élèves-tuteurs](https://www.mathsetmaryam.fr/u/Adhesion.pdf) ou des [mentors](https://www.helloasso.com/associations/maths-et-maryam/adhesions/adhesion-association) et signé la [convention de prêt de matériel](https://www.mathsetmaryam.fr/u/Convention_pret_roller.pdf).
 
@@ -46,5 +48,3 @@ Nous avons également prévu d'animer des séances de roller dance et slalom en 
 Plus d'infos à venir.
 
 {{< figure src="roller/rando-roller.jpg" caption="Randonnée en roller avec l'<b>association ANSA</b> le 1er juin 2025.">}}
-
-{{< figure src="roller/sortie-roller.jpg" caption="Sortie roller devant <b>Pierresvives</b> pendant l'été 2025.">}}

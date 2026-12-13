@@ -9,7 +9,7 @@ Pour expérimenter et développer des projets.
 
 <!--more-->
 
-## Python Cheat Sheet / Aide Mémoire Python
+## Python Cheat Sheet
 
 {{< figure src="python/Python-aide-memoire.jpg" caption="Aide-mémoire Python.">}}
 

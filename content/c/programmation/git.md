@@ -13,7 +13,7 @@ Je me souviens de la première fois que j'ai ouvert un terminal, j'avais l'impre
 
 {{< figure src="git/blog-git-1.jpg" caption="Photo de Tatiana Syrikova sur Pexels" numbered="true" >}}
 
-## C'est quoi Git, Github, Framagit... ?
+## C'est quoi (Frama)Git ?
 
 Git est un système de contrôle de version, open source, distribué et Github (Microsoft), Framagit (Framasoft, une association française) est une plate-forme d'hébergement et de collaboration sur les projets Git. <b>Framagit aide les gens à collaborer à travers le monde</b> - apprendre, partager, contribuer et construire ensemble en synchronisant le travail sur différentes machines pour résoudre divers types de problèmes et applications. En d'autres termes, Framagit est comme un bac à sable distribué et c'est gratuit !
 
@@ -29,7 +29,7 @@ Avant de plonger dans des cas d'utilisation pratiques et des commandes Git, voic
 > `Branch`: Une version d'un dossier, un pointeur mobile léger vers un commit, qui représente l'état du dossier<br>
 > `HEAD`: Le commit le plus récent sur une branche. Il représente votre répertoire de travail actuel et peut être déplacé vers différentes branches, balises ou commits lors de l'utilisation de git checkout
 
-## Cas d'utilisation et commandes Git pratiques
+## Commandes Git pratiques
 
 ### 1. Commencer
 
@@ -56,7 +56,7 @@ git clone "url"
 
 Le fichier <b>.gitignore</b> est utile pour exclure les fichiers du suivi avec Git, tels que les informations d'identification, les jetons ou les données. Vous pouvez trouver des modèles sur [Github.com/Github/gitignore](https://Github.com/Github/gitignore).
 
-### 3. Examiner l'historique et l'état du dossier de travail
+### 3. Examiner l'historique
 
 À partir de votre dossier cloné, vous pouvez répertorier l'historique des versions de la branche actuelle avec
 
