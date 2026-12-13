@@ -18,8 +18,8 @@ role: Bénévole
 
 # Organizations/Affiliations
 organizations:
-  - name: 
-    url: ""
+  - name: Académie de Bordeaux
+    url: "https://www.ac-bordeaux.fr/"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.

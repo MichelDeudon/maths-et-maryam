@@ -1,37 +1,36 @@
 ---
 # Display name
-title: Agnes
+title: Agnes Menant
 
 # Full name (for SEO)
 first_name: Agnes
-last_name:
+last_name: Menant
 
 # Username (this should match the folder name)
 authors:
-  - Agnes
+  - Agnes Menant
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: Bénévole
+role: Professeure de français et bénévole
 
 # Organizations/Affiliations
 organizations:
-  - name: 
-    url: ""
+  - name: Académie de Montpellier
+    url: "https://www.ac-montpellier.fr/"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.
 
 interests:
-  - Educ Pop
-  - Droits de l'enfant
-  - Patinoire
+  - Lettres modernes
+  - Enseignement
 
 education:
   courses:
-    - course:
+    - course: Master en lettres modernes
       institution:
       year:
 
@@ -56,4 +55,4 @@ user_groups:
   - Mentors
 ---
 
-Bonjour! Je m'appelle Agnes. J'ai rejoint l'association Maths et Maryam en 2024.
+Bonjour! Je m'appelle Agnes. J'ai rejoint l'association Maths et Maryam en 2025.

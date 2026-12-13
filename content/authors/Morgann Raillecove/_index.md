@@ -18,8 +18,8 @@ role: Médiatrice et co-présidente
 
 # Organizations/Affiliations
 organizations:
-  - name:
-    url: ''
+  - name: i.PEICC
+    url: 'https://pec-en-occitanie.org/ipeicc.html'
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.

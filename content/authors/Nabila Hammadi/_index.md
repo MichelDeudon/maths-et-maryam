@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Co-présidente
+role: Étudiante et co-présidente
 
 # Organizations/Affiliations
 organizations:
@@ -29,11 +29,11 @@ bio: Short bio.
 #  - Interet 2
 #  - Interet 3
 
-#education:
-#  courses:
-#    - course: Baccalauréat Scientifique
-#      institution: Lycée Jean Monnet
-#      year: 2025
+education:
+  courses:
+    - course: Baccalauréat Scientifique
+      institution: Lycée Jean Monnet
+      year: 2025
 
 # Social/Academic Networking
 #social:

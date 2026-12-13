@@ -14,8 +14,8 @@ role: Enseignant et co-président
 
 # Organizations/Affiliations
 organizations:
-  - name: 
-    url: ""
+  - name: Académie de Montpellier
+    url: "https://www.ac-montpellier.fr/"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Mes intérêts de recherche incluent l'écologie, la psychologie et l'apprentissage des langues.
@@ -33,9 +33,9 @@ education:
     - course: Master 2 en science des données
       institution: ENS Cachan et Télécom Paris
       year: 2019
-    - course: Master 1 en maths appliqués
+    - course: Diplôme d'Ingénieur
       institution: Ecole Polytechnique
-      year: 2017
+      year: 2018
     - course: Prépa physique chimie
       institution: Lycée Pasteur
       year: 2012-2014
