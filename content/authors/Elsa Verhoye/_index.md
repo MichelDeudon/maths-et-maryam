@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Étudiante et bénévole
+role: Animatrice et bénévole
 
 # Organizations/Affiliations
 organizations:

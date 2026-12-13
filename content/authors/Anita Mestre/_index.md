@@ -18,7 +18,7 @@ role: Animatrice et bénévole
 
 # Organizations/Affiliations
 organizations:
-  - name: Camion Pizza
+  - name: Restauration
     url: ""
 
 # Short bio (displayed in user profile at end of posts)
