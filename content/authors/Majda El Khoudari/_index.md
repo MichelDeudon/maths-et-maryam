@@ -31,7 +31,7 @@ bio: Short bio.
 
 education:
   courses:
-    - course: BTS Economie Sociale et Familiale (ESF)
+    - course: BTS Economie Sociale et Familiale
       institution: Lycée Turgot
       year: 2025 - 
     - course: Baccalauréat

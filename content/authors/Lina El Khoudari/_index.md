@@ -31,7 +31,7 @@ bio: Short bio.
 
 education:
   courses: 
-    - course: BTS Négociation et digitalisation de la relation client (NDRC)
+    - course: BTS Négociation et digitalisation de la relation client
       institution: Lycée professionnel Pierre Mendès France
       year: 2025 - 
     - course: Baccalauréat

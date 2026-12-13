@@ -14,11 +14,11 @@ authors:
 superuser: false
 
 # Role/position
-role: Professeur agrégé de mathématiques
+role: Professeur agrégé de mathématiques et VP délégué au numérique
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry
+  - name: Université Paul Valéry / UFR6
     url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)

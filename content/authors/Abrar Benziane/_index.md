@@ -32,7 +32,7 @@ bio: Short bio.
 education:
   courses:
     - course: BTS Biotechnologies
-      institution: Académie Aix-Marseilles
+      institution: Académie d'Aix-Marseille
       year: 2026
     - course: Baccalauréat
       institution: Lycée Honoré de Balzac

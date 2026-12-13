@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Entrepreneuse et co-fondatrice.
+role: Entrepreneuse et co-fondatrice
 
 # Organizations/Affiliations
 organizations:

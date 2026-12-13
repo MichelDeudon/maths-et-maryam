@@ -18,7 +18,7 @@ role: Maitresse de conférences, HDR
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry
+  - name: Université Paul Valéry / CORHIS
     url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)

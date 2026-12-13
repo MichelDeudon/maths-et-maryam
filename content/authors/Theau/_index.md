@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Bénévole
+role: Étudiant et bénévole
 
 # Organizations/Affiliations
 organizations:

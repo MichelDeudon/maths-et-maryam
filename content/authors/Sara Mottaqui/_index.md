@@ -18,8 +18,8 @@ role: Étudiante
 
 # Organizations/Affiliations
 organizations:
-  - name: Lycée Jean Monnet
-    url: 'https://jean-monnet-montpellier.mon-ent-occitanie.fr/'
+  - name: Université de Montpellier
+    url: 'https://www.umontpellier/'
 
 # Short bio (displayed in user profile at end of posts)
 bio: Short bio.

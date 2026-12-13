@@ -18,7 +18,7 @@ role: Conservateur du patrimoine naturel
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry
+  - name: Université Paul Valéry / DTES
     url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
