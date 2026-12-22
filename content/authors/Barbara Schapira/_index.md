@@ -25,24 +25,35 @@ organizations:
 bio: Short bio.
 
 interests:
-  - Recherche
-  - Mathématiques
-  - Géométrie et systèmes dynamiques
-  - Enseignement
+  - Enseignement et recherche en mathématiques
+  - Géométries, systèmes dynamiques
   - Médiation scientifique
+  - Égalité femme-homme, encouragement des filles en sciences
 
 education:
   courses:
+    - course: Professeure des université
+      institution: Université de Montpellier
+      year: 2024- 
+    - course: Maitresse de conférence
+      institution: Université de Rennes
+      year: 2015-2024 
+    - course: Maitresse de conférence
+      institution: Université d'Amiens
+      year: 2004-2015
     - course: Habilitation à diriger des recherches (HDR)
       institution: Université Picardie Jules Verne
       year: 2011
     - course: Doctorat
       institution: Université d'Orléans
       year: 2003
+    - course: DEA
+      institution: Université de Grenoble Joseph-Fourier
+      year: 1999-2000
     - course: Diplôme d'Ingénieur
       institution: Ecole Polytechnique
       year: 1996
-    - course: Mathématiques spéciales M'
+    - course: Classes prépa
       institution: Classes préparatoires
       year: 1994-1996
 
