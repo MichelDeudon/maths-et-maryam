@@ -1,6 +1,6 @@
 ---
 title: 7 astuces pour progresser en maths
-date: 2023-08-22
+date: 2026-09-08
 tags:
 - soutien scolaire montpellier
 - cours maths montpellier

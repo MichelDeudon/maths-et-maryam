@@ -1,6 +1,6 @@
 ---
 title: Le projet Roller Dance Montpellier, lauréat du budget participatif 2024
-date: 2024-04-28
+date: 2026-11-30
 tags:
 - cours de roller montpellier
 - leçon de roller

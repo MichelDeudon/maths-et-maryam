@@ -1,6 +1,6 @@
 ---
 title: Apprendre à apprendre
-date: 2023-09-15
+date: 2026-09-15
 tags:
 - apprendre une langue étrangère
 - apprendre une nouvelle langue

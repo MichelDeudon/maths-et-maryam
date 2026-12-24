@@ -53,7 +53,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Mentors
+  - Membres d'Honneur
 ---
 
 Bonjour! Je m'appelle Luc. Je suis chargé de mission transition écologique à l'université Paul Valéry et je suis parrain de l'association Maths et Maryam depuis 2024.

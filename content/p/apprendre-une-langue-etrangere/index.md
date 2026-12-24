@@ -1,6 +1,6 @@
 ---
 title: 5 façons alternatives d'apprendre une langue efficacement
-date: 2022-03-29
+date: 2026-09-01
 tags:
 - apprendre une langue étrangère
 - apprendre une nouvelle langue
