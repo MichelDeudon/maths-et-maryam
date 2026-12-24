@@ -53,7 +53,7 @@ education:
     - course: Diplôme d'Ingénieur
       institution: Ecole Polytechnique
       year: 1996
-    - course: Classes prépa
+    - course: Prépa
       institution: Classes préparatoires
       year: 1994-1996
 
