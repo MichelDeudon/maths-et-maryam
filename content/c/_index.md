@@ -1,7 +1,9 @@
 ---
 title: 📚 Projets
 type: page
+
 view: compact
+
 banner:
   caption: ''
   image: ''
