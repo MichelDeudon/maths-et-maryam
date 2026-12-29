@@ -47,4 +47,4 @@ Et bilan moral, bilans filanciers, rapports d'activités...
 
 ## Statuts de l'association
 
-Vous pouvez télécharger sur ce site les [statuts de notre association](https://www.mathsetmaryam.fr/u/Statuts-Maths-et-Maryam.pdf) (dernière modification le 11 mai 2025), les [statuts originaux](https://www.mathsetmaryam.fr/u/Statuts-Maths-et-Maryam.pdf) et la [publication au journal officiel](https://www.mathsetmaryam.fr/u/JOAFE-Maths-et-Maryam.pdf) du 21 mai 2024.
+Vous pouvez télécharger sur ce site les [statuts de notre association](https://www.mathsetmaryam.fr/u/Statuts-Maths-et-Maryam-v2.pdf) (dernière modification le 11 mai 2025), les [statuts originaux](https://www.mathsetmaryam.fr/u/Statuts-Maths-et-Maryam.pdf) et la [publication au journal officiel](https://www.mathsetmaryam.fr/u/JOAFE-Maths-et-Maryam.pdf) du 21 mai 2024.

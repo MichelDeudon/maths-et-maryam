@@ -62,6 +62,6 @@ Avec le soutien de la ville de Montpellier, l'association Maths et Maryam a orga
 - [FISE Montpellier](https://www.fise.fr/fr)
 - [Discopatine](https://www.instagram.com/discopatin.e/?hl=cs)
 
-Voir aussi: le [rapport d’Antoine Bézard sur le budget participatif](https://www.jean-jaures.org/expert/antoine-bezard/) pour la fondation Jean Jaurès.
+Voir aussi le [rapport d’Antoine Bézard sur le budget participatif](https://www.jean-jaures.org/expert/antoine-bezard/) pour la fondation Jean Jaurès.
 
 {{< cta cta_text="Continuer sur Roller Dance Montpellier 🤸‍" cta_link="https://www.mathsetmaryam.fr/c/roller/" >}}

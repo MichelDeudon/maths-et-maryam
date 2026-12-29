@@ -7,11 +7,9 @@ design:
   columns: '1'
 ---
 
-Après 2-3 années riches de rencontres et d'échanges, et suite à des changements dans les situations personnelles et professionnelles des bénévoles, les projets et développement de l'association Maths et Maryam sont temporairement mis sur pause (en hibernation). <b>Un grand merci</b> à tous les bénévoles, adhérents et sympathisants de l'association 🌺
+Le [soutien scolaire](https://www.mathsetmaryam.fr/asso/soutien-scolaire-montpellier/) à la <b>Médiathèque Pierresvives</b> reprendra le mercredi 6 janvier 2027, de 17h à 19h pour les <b>3e et lycéens</b>. Pour s'inscrire ou se désinscrire, merci de renseigner le document [soutien scolaire 2026-2027](https://annuel.framapad.org/p/soutien-scolaire-aoob).
 
-Le [soutien scolaire](https://www.mathsetmaryam.fr/asso/soutien-scolaire-montpellier/) à la <b>Médiathèque Pierresvives</b> a repris le mercredi 18 novembre 2026, de 17h à 19h pour les <b>3e + lycéens</b>. Pour s'inscrire ou se désinscrire, merci de renseigner le document [soutien scolaire 2026-2027](https://annuel.framapad.org/p/soutien-scolaire-aoob).
-
-👉 On est à la recherche de bénévoles (étudiants, retraités, salariés...) à <b>Montpellier</b> pour nous aider ponctuellement ou régulièrement, que ce soit pour l'aide aux devoirs, le soutien scolaire ou pour animer des ateliers, accompagner des sorties... Merci !
+👉 On est à la recherche de <b>bénévoles à Montpellier</b> (étudiants, retraités, salariés...) pour nous aider ponctuellement ou régulièrement, que ce soit pour l'aide aux devoirs, le soutien scolaire ou pour animer des ateliers, accompagner des sorties... <b>Un grand merci</b> à tous les bénévoles, adhérents et sympathisants de l'association ! 🌺
 
 {{% cta cta_link="./u/Adhesion.pdf" cta_text="Adhérer à l'asso Maths et Maryam ✅" %}}
 
