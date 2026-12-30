@@ -18,11 +18,13 @@ design:
 > _Un grand merci Morgann. Merci infiniment pour tout ce que tu as fait pour moi. Franchement, j’ai connu des gens vraiment très durs, mais des personnes comme toi, il en existe trop peu aujourd’hui. Tu es bienveillante, patiente, à l’écoute, et toujours prête à aider — c’est rare, et je suis tellement reconnaissante d’être tombée sur toi. J’aimerais tellement qu’il y ait plus de gens comme toi.
 Encore merci, du fond du cœur ❤._ - Majda, élève-tutrice en Tle au Lycée Turgot (2025).
 
+> _Une association de valeur et de bienveillance qui promulgue l'évolution des compétences de nos enfants._ - Bineta, mère de Fatoumata (2025).
+
 > _Très bonne association avec diverses activités proposées aux enfants. Les bénévoles sont très impliqués et très attentifs aux enfants._ - Najet, mère de Yanis et Lilya (2025).
 
 > _Viens, c'est tellement cool. Ils vont te donner des astuces vraiment faciles =P_ - Majda, élève-tutrice en 4e au collège Arthur Rimbaud (2025).
 
-> _L’association Maths et Maryam est une super association avec des bénévoles engagés, patients et toujours à l’écoute. Ils sont disponibles quand on a besoin et prêts à aider au maximum. On sent qu’ils sont vraiment là pour nous, et ça fait du bien. Merci à eux !_ - Wiam, élève-tutrice en Tle au Lycée Jean Monnet (2024)
+> _L’association Maths et Maryam est une super association avec des bénévoles engagés, patients et toujours à l’écoute. Ils sont disponibles quand on a besoin et prêts à aider au maximum. On sent qu’ils sont vraiment là pour nous, et ça fait du bien. Merci à eux !_ - Wiam, élève-tutrice en Tle au Lycée Jean Monnet (2024).
 
 > _Merci Michel pour ce stage, c’est la toute première fois que j’enseignais à des élèves et c’est une expérience que j’ai vraiment appréciée. Ça m’a vraiment permis de prendre confiance en moi. Merci pour les 50 euros (j’économise pour m’acheter un iPad pour mes études ). Merci à toi et Morgann pour tout et bonne fin de vacances._ - Nabila, élève-tutrice en Tle au Lycée Jean Monnet (2024).
 
@@ -35,7 +37,7 @@ Un grand merci à Michel, et j’espère que son projet verra la plus grande lum
 
 > _Merci beaucoup Morgann pour ton aide, franchement je te remercie du fond du coeur. Tu es une personne en or, très gentille, intelligente, il y a trop de choses à dire. Je me débrouille de mieux en mieux surtout en français. J'ai pris la relève, t'as vu ça, grâce à toi, tu m'as appris beaucoup de choses, tu m'as vraiment aidé, franchement franchement sans toi je ne sais pas comment j'aurais fait. Profite bien de tes vacances au maximum 💕._ - Manal, élève-tutrice en 3e au collège des Escholiers de la Mosson (2023).
 
-> _La météo émotionnelle du jour, c'est super bien qu'on puisse nous demander ça. On a tendance à penser que l'on est peu proche entre l'encadrant pédagogique et étudiant, c'est bien de réduire cette pseudo distance!_ - Thomas, élève-tuteur en licence MIASHS à l'université Paul Valéry (2023).
+> _La météo émotionnelle du jour, c'est super bien qu'on puisse nous demander ça. On a tendance à penser que l'on est peu proche entre l'encadrant pédagogique et étudiant, c'est bien de réduire cette pseudo distance!_ - Thomas, étuduant en licence MIASHS à l'université Paul Valéry (2023).
 
 > _Nous tenons à adresser nos sincères remerciements à Michel qui a apporté une contribution de très bonne qualité à cette édition [de l'aide aux devoirs à la médiathèque Pierresvives], avec une présence durant les sept jours du début jusqu’à la fin de chaque séance tout en étant toujours disponible et bienveillant envers les élèves. Il a réussi à rajouter encore plus de motivations à certains élèves, de sorte qu’ils ne voulaient plus le quitter après cela._ - Karim, enseignant au CFAI de Baillargues (2022).
 

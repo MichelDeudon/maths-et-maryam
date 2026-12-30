@@ -14,11 +14,11 @@ authors:
 superuser: false
 
 # Role/position
-role: Professeur agrégé de mathématiques et VP numérique
+role: Professeur agrégé de mathématiques
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry / UFR6
+  - name: Université Paul Valéry
     url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
@@ -55,4 +55,4 @@ user_groups:
   - Membres d'Honneur
 ---
 
-Bonjour! Je m'appelle Laurent. J'enseigne à l'université Paul Valéry et je suis parrain de l'association Maths et Maryam depuis 2024.
+Bonjour! Je m'appelle Laurent. J'enseigne à l'[Université Paul Valéry](https://www.umpv.fr/) (UFR6) et je suis parrain de l'association Maths et Maryam depuis 2024.

@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Bénévole
+role: Étudiante
 
 # Organizations/Affiliations
 organizations:
@@ -33,7 +33,7 @@ education:
   courses:
     - course: Childhood Studies
       institution: University of Applied Sciences Potsdam
-      year: Année
+      year: 2024
 
 # Social/Academic Networking
 social:

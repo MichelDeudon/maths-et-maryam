@@ -14,11 +14,11 @@ authors:
 superuser: false
 
 # Role/position
-role: Ingénieur de recherche et bénévole
+role: Ingénieur de recherche
 
 # Organizations/Affiliations
 organizations:
-  - name: Université de Montpellier / Marbec
+  - name: Université de Montpellier
     url: "https://umr-marbec.fr/"
 
 # Short bio (displayed in user profile at end of posts)
@@ -53,4 +53,4 @@ user_groups:
   - Mentors
 ---
 
-Bonjour! Je m'appelle Adrien. J'ai rejoint l'association Maths et Maryam en 2025.
+Bonjour! Je m'appelle Adrien. Je suis ingénieur de recherche à l'Université de Montpellier (MARBEC). J'ai rejoint l'association Maths et Maryam en 2025.

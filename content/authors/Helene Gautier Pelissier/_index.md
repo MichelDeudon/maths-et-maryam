@@ -18,7 +18,7 @@ role: Professeure agrégée en sciences et techniques médico sociales
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry / UFR6
+  - name: Université Paul Valéry
     url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
@@ -53,4 +53,4 @@ user_groups:
   - Membres d'Honneur
 ---
 
-Bonjour! Je m'appelle Hélène. J'enseigne à l'université Paul Valéry et je suis marraine de l'association Maths et Maryam depuis 2024.
+Bonjour! Je m'appelle Hélène. J'enseigne à l'[Université Paul Valéry](https://www.umpv.fr/) (UFR6) et je suis marraine de l'association Maths et Maryam depuis 2024.

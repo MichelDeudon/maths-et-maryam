@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Entrepreneuse et co-fondatrice
+role: Entrepreneuse
 
 # Organizations/Affiliations
 organizations:
@@ -59,4 +59,4 @@ user_groups:
   - Membres d'Honneur
 ---
 
-Bonjour! Je m'appelle Eva. J'enseigne à l'université Paul Valéry et je suis marraine de l'association Maths et Maryam depuis 2024.
+Bonjour! Je m'appelle Eva. J'enseigne à l'[Université Paul Valéry](https://www.umpv.fr/) (UFR4) et je suis marraine de l'association Maths et Maryam depuis 2024.

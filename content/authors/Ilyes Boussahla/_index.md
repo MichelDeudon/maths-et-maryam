@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professeur agrégé de mathématiques et bénévole
+role: Professeur agrégé de mathématiques
 
 # Organizations/Affiliations
 organizations:
@@ -33,11 +33,9 @@ education:
     - course: Diplôme d'ingénieur
       institution: Ecole Centrale de Nantes
       year: 2018
-    - course: Classes Préparatoires aux Grandes Ecoles
+    - course: Prépa
       institution: Lycée Pierre de Fermat
       year: 2012-2014
-
-
 
 # Social/Academic Networking
 social:

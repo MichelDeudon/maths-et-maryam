@@ -14,11 +14,11 @@ authors:
 superuser: false
 
 # Role/position
-role: Maitresse de conférences, HDR
+role: Maitresse de conférences
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry / UFR4
+  - name: Université Paul Valéry
     url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
@@ -59,4 +59,4 @@ user_groups:
   - Membres d'Honneur
 ---
 
-Bonjour! Je m'appelle Sophia. Je suis enseignante chercheuse universitaire et marraine de l'association Maths et Maryam depuis 2024.
+Bonjour! Je m'appelle Sophia. Je suis enseignante chercheuse à l'[Université Paul Valéry](https://www.umpv.fr/) (UFR4) et marraine de l'association Maths et Maryam depuis 2024.

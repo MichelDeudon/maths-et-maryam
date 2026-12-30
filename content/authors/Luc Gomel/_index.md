@@ -18,7 +18,7 @@ role: Conservateur du patrimoine naturel
 
 # Organizations/Affiliations
 organizations:
-  - name: Université Paul Valéry / DTES
+  - name: Université Paul Valéry
     url: "https://www.umpv.fr"
 
 # Short bio (displayed in user profile at end of posts)
@@ -36,7 +36,7 @@ education:
       year: 1996-1997
     - course: Ingénieur agronome
       institution: Institut Agro Montpellier
-      year: 1983–1986
+      year: 1983-1986
 
 # Social/Academic Networking
 #social:
@@ -56,4 +56,4 @@ user_groups:
   - Membres d'Honneur
 ---
 
-Bonjour! Je m'appelle Luc. Je suis chargé de mission transition écologique à l'université Paul Valéry et je suis parrain de l'association Maths et Maryam depuis 2024.
+Bonjour! Je m'appelle Luc. Je suis chargé de mission transition écologique à l'université Paul Valéry (DTES) et je suis parrain de l'association Maths et Maryam depuis 2024.

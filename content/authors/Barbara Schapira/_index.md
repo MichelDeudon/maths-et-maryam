@@ -18,7 +18,7 @@ role: Mathématicienne et professeure des universités
 
 # Organizations/Affiliations
 organizations:
-  - name: Université de Montpellier / IMAG
+  - name: Université de Montpellier
     url: "https://imag.umontpellier.fr/"
 
 # Short bio (displayed in user profile at end of posts)
@@ -72,4 +72,4 @@ user_groups:
   - Membres d'Honneur
 ---
 
-Bonjour! Je m'appelle Barbara. Je suis enseignante chercheuse universitaire et marraine de l'association Maths et Maryam depuis 2026.
+Bonjour! Je m'appelle Barbara. Je suis enseignante chercheuse à l'Université de Montpellier (IMAG) et marraine de l'association Maths et Maryam depuis 2026.

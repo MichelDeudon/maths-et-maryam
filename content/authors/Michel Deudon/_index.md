@@ -23,7 +23,7 @@ bio: Mes intérêts de recherche incluent l'écologie, la psychologie et l'appre
 interests:
   - Educ Pop
   - Roller Dance
-  - Science
+  - Art et Science
 
 education:
   courses:
@@ -36,7 +36,7 @@ education:
     - course: Diplôme d'Ingénieur
       institution: Ecole Polytechnique
       year: 2018
-    - course: Prépa physique chimie
+    - course: Prépa
       institution: Lycée Pasteur
       year: 2012-2014
 
@@ -72,4 +72,4 @@ user_groups:
   - Mentors
 ---
 
-Bonjour! Je m'appelle Michel, je suis né à New York 🗽. J'enseigne à l'université [Paul Valéry Montpellier 3](https://www.univ-montp3.fr/) et à la [médiathèque Pierresvives](https://pierresvives.herault.fr/), les [maths](https://www.mathsetmaryam.fr/c/maths/), la [physique-chimie](https://www.mathsetmaryam.fr/c/physique-chimie/) et l'[anglais](https://www.mathsetmaryam.fr/c/english/). J'ai travaillé comme data scientist à l'université de Tokyo, Element AI (Londres), Vinted (Berlin) et mentoré des doctorants à la NASA. J'ai co-fondé le Binet Soupe en 2015 et l'association [Local Seasonal](https://www.mathsetmaryam.fr/asso/local-seasonal/) en 2020 pour célébrer la biodiversité au fil des saisons. Depuis deux ans, j'anime des [ateliers préventifs santé écrans](https://www.mathsetmaryam.fr/c/numerique-ecologie/prevention-sante-ecrans/) et des [cours collectifs de roller danse](https://www.mathsetmaryam.fr/c/roller/).
+Bonjour! Je m'appelle Michel, je suis né à New York 🗽. J'enseigne les [mathématiques](https://www.mathsetmaryam.fr/c/maths/) au [Lycée Jean Monnet](https://jean-monnet-montpellier.mon-ent-occitanie.fr/). Par le passé, j'ai enseigné en licence et master MIASHS à l'[Université Paul Valéry](https://www.umpv.fr/) (UFR6). J'ai également travaillé comme data scientist à l'université de Tokyo, Element AI (Londres), Vinted (Berlin) et mentoré des doctorants à la [NASA](https://fdl.ai/fdl-2019). J'ai co-fondé le Binet Soupe en 2015 et l'association [Local Seasonal](https://www.mathsetmaryam.fr/asso/local-seasonal/) en 2020 pour célébrer la biodiversité au fil des saisons. Depuis trois ans, j'anime des [ateliers préventifs santé écrans](https://www.mathsetmaryam.fr/c/numerique-ecologie/prevention-sante-ecrans/) et des [cours collectifs de roller dance](https://www.mathsetmaryam.fr/c/roller/).
